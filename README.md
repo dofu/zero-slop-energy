@@ -10,10 +10,6 @@ This skill was created for users who are new to AI or UX design. This skill help
 
 This is not against AI. A one-time prompt handed over as finished design is the concern. The same list works on web pages, UI and copy.
 
-Author: Shin, with many painful hours spent reviewing vibe coded work. Last updated 30 November 2026.
-
-The list was written on 28 November 2026 and Figma Make was tested on 30 November 2026. AI updates happen so quickly that they make thawing my frozen chicken look awfully slow, so some of this may be stale by the time you read it.
-
 ![Purple hero](examples/purple-hero.png)
 
 
@@ -116,6 +112,12 @@ The whole list is one plain text file: [SKILL.md](skills/zero-slop-energy/SKILL.
 - It does not judge whether a design is good. A screen can pass every check and still be the wrong screen.
 - It does not overrule a brand guide or a deliberate choice. If purple is your brand colour, purple is fine; tell Claude and it will leave it alone.
 - It is a list of current habits and habits change. Expect it to need updating.
+
+## About this list
+
+Author: Shin, with many painful hours spent reviewing vibe coded work. Last updated 30 November 2026.
+
+The list was written on 28 November 2026 and Figma Make was tested on 30 November 2026. AI updates happen so quickly that they make thawing my frozen chicken look awfully slow, so some of this may be stale by the time you read it.
 
 ## Contributing
 

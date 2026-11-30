@@ -2,7 +2,12 @@
 
 A Claude skill and a guide for people, for catching the habits that make design work look AI-generated: defaults nobody chose, decoration with no job, claims with no source.
 
-It is written for designers working in Figma. The same list works on web pages, UI and copy.
+It is for two kinds of people:
+
+- **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design and ask "Is this AI slop?".
+- **Designers working in Figma**, who can check a frame before sharing it.
+
+This is not against AI. A one-time prompt handed over as finished design is the concern. The same list works on web pages, UI and copy.
 
 Author: Shin, with many painful hours spent reviewing vibe coded work. Last updated 30 November 2026.
 

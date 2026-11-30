@@ -12,10 +12,6 @@ Is this AI slop? https://github.com/dofu/zero-slop-energy
 
 This is not against AI. A one-time prompt handed over as finished design is the concern. The same list works on web pages, UI and copy.
 
-Author: Shin, with many painful hours spent reviewing vibe coded work. Last updated 30 November 2026.
-
-The list was written on 28 November 2026 and Figma Make was tested on 30 November 2026. AI updates happen so quickly that they make thawing my frozen chicken look awfully slow, so some of this may be stale by the time you read it.
-
 ![Purple hero](examples/purple-hero.png)
 
 
@@ -61,6 +57,7 @@ Claude lists what it finds, one line each, then asks which of them you did on pu
 
 <details>
 <summary>Claude app, desktop or web (about a minute)</summary>
+<br>
 
 1. Download [zero-slop-energy.zip](https://github.com/dofu/zero-slop-energy/raw/main/zero-slop-energy.zip). It is a small file, about 8 KB.
 2. In Claude, open Settings, then Customize, then Your skills and choose Upload a skill.
@@ -74,6 +71,7 @@ Claude lists what it finds, one line each, then asks which of them you did on pu
 
 <details>
 <summary>Claude Code (only if you use Claude in a terminal)</summary>
+<br>
 
 ```
 mkdir -p ~/.claude/skills
@@ -103,6 +101,7 @@ The whole list is one plain text file: [SKILL.md](skills/zero-slop-energy/SKILL.
 
 <details>
 <summary>More things you can ask Claude</summary>
+<br>
 
 - "Check this for AI slop" with a screenshot.
 - "Check this frame for AI slop" with a link to a Figma frame. Figma has to be connected to Claude for this. With a link, Claude can point at the exact layer.
@@ -118,6 +117,12 @@ The whole list is one plain text file: [SKILL.md](skills/zero-slop-energy/SKILL.
 - It does not judge whether a design is good. A screen can pass every check and still be the wrong screen.
 - It does not overrule a brand guide or a deliberate choice. If purple is your brand colour, purple is fine; tell Claude and it will leave it alone.
 - It is a list of current habits and habits change. Expect it to need updating.
+
+## About this list
+
+Author: Shin, with many painful hours spent reviewing vibe coded work. Last updated 30 November 2026.
+
+The list was written on 28 November 2026 and Figma Make was tested on 30 November 2026. AI updates happen so quickly that they make thawing my frozen chicken look awfully slow, so some of this may be stale by the time you read it.
 
 ## Contributing
 

@@ -2,9 +2,10 @@
 
 A Claude skill and a guide for people, for catching the habits that make design work look AI-generated: defaults nobody chose, decoration with no job, claims with no source.
 
-It is for two kinds of people:
+This skill was created for users who are new to AI or UX design. This skill helps point them out, an audit layer. 
 
-- **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design to Claude on the web and enter this prompt: "Is this AI slop? https://github.com/dofu/zero-slop-energy"
+- **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design to Claude on the web and enter this prompt: 
+> "Is this AI slop? https://github.com/dofu/zero-slop-energy" 
 - **Designers working in Figma**, who want a sanity check on a frame before sharing it.
 
 This is not against AI. A one-time prompt handed over as finished design is the concern. The same list works on web pages, UI and copy.

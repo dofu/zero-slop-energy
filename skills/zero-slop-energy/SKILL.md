@@ -9,6 +9,13 @@ description: Check design and writing for the habits that make work look AI-gene
 
 It works on Figma files and equally on web pages, slides, carousels, articles and UI copy.
 
+## When this was written
+
+- **The list of tells:** written on 28 November 2026, from how generated work looked at that time.
+- **Figma Make:** tested on 30 November 2026 with Make's default model (auto) and two bare prompts: "Create an analytics dashboard for an online store." and "Create a mobile shopping app flow: home, product list, product detail, cart, checkout and order confirmation." V26, F2 and the wider F1 were added that day.
+
+The tools and their models change quickly, so some of this may not hold a year from now. Read each tell as true of its date and test again before relying on it.
+
 ## How to run a check
 
 1. **Know what is being checked.** A Figma frame or selection, a file, or pasted text. If it is not clear which, ask once.
@@ -81,6 +88,7 @@ In the tables below, the last column is a suggestion. The brand guide and the de
 | V23 | **An icon on every point**: each bullet, heading or card gets its own icon, so every point carries the same weight and none of the icons says anything | An icon instance beside every list row or above every heading in a section; a different icon for each, all the same size | Icons only where they help someone find or recognise a thing. Group related points and let the important one be bigger. |
 | V24 | **Stock entrance motion**: every section fades in from below as it scrolls into view, same distance, same timing, staggered | In a prototype, the same move-in on every frame; in code, opacity with a vertical shift of about 600 ms and a 100 ms stagger on everything | Motion only where it explains a change. Most content needs none. |
 | V25 | **Glow around buttons**: a soft coloured halo behind the main button, often on cards and inputs too | A drop shadow with no offset, a large blur and the button's own colour instead of a neutral one; the same effect repeated on several components | A flat fill. A neutral shadow only where something floats above the page. A clear outline for keyboard focus, which is a different job. |
+| V26 | **A different accent colour on every card**: a row of like things (metric cards, list rows, status tags) where each one gets its own colour, so the colours cancel each other out and none of them means anything | Sibling frames of the same build whose accent fill, stroke, side bar or icon tint differs on each one; four or more accent colours on one screen | One accent for the screen. A second colour only where it carries a meaning that is also given in words, such as a status. |
 
 ## Product UI tells
 
@@ -109,7 +117,8 @@ These are about how the file is built, not how the screen looks. A screen can lo
 
 | | Tell | How to spot it in Figma | Use in its place |
 |---|---|---|---|
-| F1 | **A flat image where layers should be**: a screen, card, chart or illustration that is one picture, so nothing in it can be selected, edited, resized or inspected | A frame whose only content is a rectangle with an image fill; words on the screen but no text layers; an image fill that itself shows buttons and text | Real layers: text as text, shapes as vectors, layout as auto layout, repeated parts as components. An image only for what is truly a picture. |
+| F1 | **A flat image where layers should be**: a screen, card, chart, illustration, icon or background that is one picture, so nothing in it can be selected, edited, recoloured, resized or inspected. A generated picture placed in a frame that is otherwise built from layers counts: the text beside it can be edited and the picture cannot | A frame whose only content is a rectangle with an image fill; words on the screen but no text layers; an image fill that itself shows buttons, text, icons or simple shapes; an image fill sitting in a frame whose other layers are real text and components; a whole screen that arrives as one code layer or embedded preview with nothing inside to select; a separate image for every size of the same background | Real layers: text as text, shapes as vectors, layout as auto layout, repeated parts as components. An image only for what is truly a picture, such as a photograph. |
+| F2 | **Auto layout that holds at one width only**: the frames use auto layout, but widths are fixed, nothing wraps or stacks and pictures are placed by absolute position, so the screen breaks when it is resized to a phone. Auto layout being switched on is not the test; what the layout does when it is resized is | Stretch or shrink the outer frame and nothing inside moves; the outer frames are fixed size, so the auto layout further in never gets to act; auto layout frames whose children are all fixed width; no wrap and no minimum or maximum width anywhere; layers with absolute position inside auto layout frames; side padding fixed at a desktop value; only one screen width drawn | Fill and hug sizing with minimum and maximum widths, wrap where a row should stack and the picture inside the layout. Resize the frame to phone width before calling it done. |
 
 ## Copy tells
 
@@ -128,6 +137,7 @@ These are about how the file is built, not how the screen looks. A screen can lo
 ## Checking work that is not in Figma
 
 - **Code and text files:** search for the characters and words in C4, C5 and C8 and list file names for C9; for `border-left`, `border-right`, `border-top` and inset `box-shadow` stripes (V8); for gradient declarations (V1); for large blurred or radial-gradient circles behind the content (V2).
+- **Figma Make files:** a Make file is code, not layers. Judge the look and the copy from a picture of the preview, or from its code. A Make preview pasted into a design file is one code layer; that is F1 until it is turned into real layers and F2 cannot be checked before then. The test behind this is dated under "When this was written".
 - **Slides and carousels:** render every slide and check each against the visual, product UI and dashboard lists; read every line against the copy list.
 
 ## Better options

@@ -4,7 +4,7 @@ A Claude skill and a guide for people, for catching the habits that make design 
 
 It is for two kinds of people:
 
-- **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design and ask "Is this AI slop?" with this link: https://github.com/dofu/zero-slop-energy
+- **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design to Claude on the web and enter this prompt: "Is this AI slop? https://github.com/dofu/zero-slop-energy"
 - **Designers working in Figma**, who want a sanity check on a frame before sharing it.
 
 This is not against AI. A one-time prompt handed over as finished design is the concern. The same list works on web pages, UI and copy.
@@ -111,6 +111,8 @@ Nothing here is purple. Asked for no style at all, the tool went to one of the o
 Read the list and the examples on this page, then go through a frame before you share it. The detail for each tell is in [SKILL.md](skills/zero-slop-energy/SKILL.md), which is plain text and readable as it is.
 
 ## Use it with Claude
+
+The quickest way needs no install. Upload your design to Claude on the web and enter this prompt: "Is this AI slop? https://github.com/dofu/zero-slop-energy". Claude reads the list from this page. Install the skill, as below, if you will use it often.
 
 ### In the Claude app (desktop or web)
 

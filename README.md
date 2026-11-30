@@ -5,7 +5,7 @@ A Claude skill and a guide for people, for catching the habits that make design 
 It is for two kinds of people:
 
 - **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design and ask "Is this AI slop?" with this link: https://github.com/dofu/zero-slop-energy
-- **Designers working in Figma**, who can check a frame before sharing it.
+- **Designers working in Figma**, who want a sanity check on a frame before sharing it.
 
 This is not against AI. A one-time prompt handed over as finished design is the concern. The same list works on web pages, UI and copy.
 

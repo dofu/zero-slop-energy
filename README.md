@@ -43,15 +43,22 @@ A dashboard that Figma Make produced from one bare prompt, "Create an analytics 
 
 Nothing here is purple. Asked for no style at all, the tool went to one of the other default looks.
 
-## Use it by hand
+## How to use it
 
-Read the list and the examples on this page, then go through a frame before you share it. The detail for each tell is in [SKILL.md](skills/zero-slop-energy/SKILL.md), which is plain text and readable as it is.
+### 1. Quickest: no install
 
-## Use it with Claude
+Upload your design to Claude on the web and enter:
 
-The quickest way needs no install. Upload your design to Claude on the web and enter this prompt: "Is this AI slop? https://github.com/dofu/zero-slop-energy". Claude reads the list from this page. Install the skill, as below, if you will use it often.
+```
+Is this AI slop? https://github.com/dofu/zero-slop-energy
+```
 
-### In the Claude app (desktop or web)
+Claude lists what it finds, one line each, then asks which of them you did on purpose. It changes nothing until you ask.
+
+### 2. Use it often: install it once
+
+<details>
+<summary>Claude app, desktop or web (about a minute)</summary>
 
 1. Download [zero-slop-energy.zip](https://github.com/dofu/zero-slop-energy/raw/main/zero-slop-energy.zip). It is a small file, about 8 KB.
 2. In Claude, open Settings, then Customize, then Your skills and choose Upload a skill.
@@ -59,22 +66,12 @@ The quickest way needs no install. Upload your design to Claude on the web and e
 4. Check the switch beside "zero-slop-energy" is on.
 5. Start a new chat, add a screenshot of your design and type: "Check this for AI slop."
 
-Claude lists what it found, one line each, then asks which of them you did on purpose and leaves those out. It changes nothing until you ask it to fix something.
-
-You only install it once.
-
 **If you pressed GitHub's green Code button:** that downloads everything on this page as one large ZIP and Claude will not accept it. Open it and inside you will find the small `zero-slop-energy.zip`. That is the one to upload.
 
-### Things you can ask
+</details>
 
-- "Check this for AI slop" with a screenshot.
-- "Check this frame for AI slop" with a link to a Figma frame. Figma has to be connected to Claude for this. With a link, Claude can point at the exact layer.
-- "Is this landing page vibecoded?" with the code or a screenshot.
-- "Check this copy for AI tells" with the text.
-- "Fix U1 and V21 on this frame" after a check. Claude asks for your colours, real content and the screen's main action if it does not have them.
-- "Read zero slop energy before you design this screen", to use the list from the start.
-
-### In Claude Code (only if you use Claude in a terminal)
+<details>
+<summary>Claude Code (only if you use Claude in a terminal)</summary>
 
 ```
 mkdir -p ~/.claude/skills
@@ -86,13 +83,33 @@ This adds one folder with one file, `SKILL.md`. You can delete the downloaded `z
 
 To update, delete the downloaded `zero-slop-energy` folder if you kept it, then run the last two commands again. To remove the skill, delete the folder `~/.claude/skills/zero-slop-energy`.
 
-## Use it with another AI tool
+</details>
 
-The list is plain text, so other tools can read it. Upload your design and enter this prompt: "Is this AI slop? Use this list: https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md"
+### 3. Another AI tool
 
-Coding agents that read an `AGENTS.md` file will find one at the top of this repo; it points them to the same list.
+Upload your design and enter:
 
-This has been tested in Claude only. The steps that read Figma layers need Claude's Figma connection, so another tool checks what a screenshot and the text can show.
+```
+Is this AI slop? Use this list: https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md
+```
+
+Tested in Claude only. Another tool checks what a screenshot and the text can show; the steps that read Figma layers need Claude's Figma connection. Coding agents that read an `AGENTS.md` file will find one at the top of this repo.
+
+### Or read it yourself
+
+The whole list is one plain text file: [SKILL.md](skills/zero-slop-energy/SKILL.md).
+
+<details>
+<summary>More things you can ask Claude</summary>
+
+- "Check this for AI slop" with a screenshot.
+- "Check this frame for AI slop" with a link to a Figma frame. Figma has to be connected to Claude for this. With a link, Claude can point at the exact layer.
+- "Is this landing page vibecoded?" with the code or a screenshot.
+- "Check this copy for AI tells" with the text.
+- "Fix U1 and V21 on this frame" after a check. Claude asks for your colours, real content and the screen's main action if it does not have them.
+- "Read zero slop energy before you design this screen", to use the list from the start.
+
+</details>
 
 ## What it does not do
 

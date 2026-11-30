@@ -149,6 +149,14 @@ This adds one folder with one file, `SKILL.md`. You can delete the downloaded `z
 
 To update, delete the downloaded `zero-slop-energy` folder if you kept it, then run the last two commands again. To remove the skill, delete the folder `~/.claude/skills/zero-slop-energy`.
 
+## Use it with another AI tool
+
+The list is plain text, so other tools can read it. Upload your design and enter this prompt: "Is this AI slop? Use this list: https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md"
+
+Coding agents that read an `AGENTS.md` file will find one at the top of this repo; it points them to the same list.
+
+This has been tested in Claude only. The steps that read Figma layers need Claude's Figma connection, so another tool checks what a screenshot and the text can show.
+
 ## What it does not do
 
 - It does not judge whether a design is good. A screen can pass every check and still be the wrong screen.

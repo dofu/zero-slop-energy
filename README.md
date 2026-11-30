@@ -55,6 +55,7 @@ Claude lists what it finds, one line each, then asks which of them you did on pu
 
 <details>
 <summary>Claude app, desktop or web (about a minute)</summary>
+<br>
 
 1. Download [zero-slop-energy.zip](https://github.com/dofu/zero-slop-energy/raw/main/zero-slop-energy.zip). It is a small file, about 8 KB.
 2. In Claude, open Settings, then Customize, then Your skills and choose Upload a skill.
@@ -68,6 +69,7 @@ Claude lists what it finds, one line each, then asks which of them you did on pu
 
 <details>
 <summary>Claude Code (only if you use Claude in a terminal)</summary>
+<br>
 
 ```
 mkdir -p ~/.claude/skills
@@ -97,6 +99,7 @@ The whole list is one plain text file: [SKILL.md](skills/zero-slop-energy/SKILL.
 
 <details>
 <summary>More things you can ask Claude</summary>
+<br>
 
 - "Check this for AI slop" with a screenshot.
 - "Check this frame for AI slop" with a link to a Figma frame. Figma has to be connected to Claude for this. With a link, Claude can point at the exact layer.

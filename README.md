@@ -85,9 +85,9 @@ To update, delete the downloaded `zero-slop-energy` folder if you kept it, then 
 
 </details>
 
-### 3. Gemini and other AI tools
+### 3. Gemini, Copilot and other AI tools
 
-Gemini cannot open links, so give it the list as a file.
+Gemini and Copilot cannot open links, so give them the list as a file.
 
 1. Open [SKILL.md](https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md) and save it (in your browser: File, then Save Page As).
 2. Upload `SKILL.md` and your design together.
@@ -97,7 +97,7 @@ Gemini cannot open links, so give it the list as a file.
 Is this AI slop? Check it against the attached list.
 ```
 
-Tested in Claude, ChatGPT and Gemini. Another tool checks what a screenshot and the text can show; the steps that read Figma layers need Claude's Figma connection. Coding agents that read an `AGENTS.md` file will find one at the top of this repo.
+Tested in Claude, ChatGPT, Gemini and Copilot in Teams. Another tool checks what a screenshot and the text can show; the steps that read Figma layers need Claude's Figma connection. Coding agents that read an `AGENTS.md` file will find one at the top of this repo.
 
 ### Or read it yourself
 

@@ -4,7 +4,7 @@ A Claude skill and a guide for people, for catching the habits that make design 
 
 This skill was created for users who are new to AI or UX design. This skill helps point them out, an audit layer. 
 
-- **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design to Claude on the web and enter this prompt: 
+- **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design to the Claude app or ChatGPT and enter this prompt: 
 ```
 Is this AI slop? https://github.com/dofu/zero-slop-energy
 ```
@@ -45,13 +45,13 @@ Nothing here is purple. Asked for no style at all, the tool went to one of the o
 
 ### 1. Quickest: no install
 
-Upload your design to Claude on the web and enter:
+Upload your design to the Claude app or ChatGPT and enter:
 
 ```
 Is this AI slop? https://github.com/dofu/zero-slop-energy
 ```
 
-Claude lists what it finds, one line each, then asks which of them you did on purpose. It changes nothing until you ask.
+It lists what it finds, one line each, then asks which of them you did on purpose. It changes nothing until you ask.
 
 ### 2. Use it often: install it once
 
@@ -85,15 +85,19 @@ To update, delete the downloaded `zero-slop-energy` folder if you kept it, then 
 
 </details>
 
-### 3. Another AI tool
+### 3. Gemini, Copilot and other AI tools
 
-Upload your design and enter:
+Gemini and Copilot cannot open links, so give them the list as a file.
+
+1. Open [SKILL.md](https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md) and save it (in your browser: File, then Save Page As).
+2. Upload `SKILL.md` and your design together.
+3. Enter:
 
 ```
-Is this AI slop? Use this list: https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md
+Is this AI slop? Check it against the attached list.
 ```
 
-Tested in Claude only. Another tool checks what a screenshot and the text can show; the steps that read Figma layers need Claude's Figma connection. Coding agents that read an `AGENTS.md` file will find one at the top of this repo.
+Tested in Claude, ChatGPT, Gemini and Copilot in Teams. Another tool checks what a screenshot and the text can show; the steps that read Figma layers need Claude's Figma connection. Coding agents that read an `AGENTS.md` file will find one at the top of this repo.
 
 ### Or read it yourself
 

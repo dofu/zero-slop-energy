@@ -4,7 +4,7 @@ A Claude skill and a guide for people, for catching the habits that make design 
 
 This skill was created for users who are new to AI or UX design. This skill helps point them out, an audit layer. 
 
-- **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design to Claude on the web and enter this prompt: 
+- **Managers and clients** who have been handed design work and cannot tell whether a designer made it or one prompt did. Upload the design to the Claude app or ChatGPT and enter this prompt: 
 ```
 Is this AI slop? https://github.com/dofu/zero-slop-energy
 ```
@@ -45,7 +45,7 @@ Nothing here is purple. Asked for no style at all, the tool went to one of the o
 
 ### 1. Quickest: no install
 
-Upload your design to Claude on the web and enter:
+Upload your design to the Claude app or ChatGPT and enter:
 
 ```
 Is this AI slop? https://github.com/dofu/zero-slop-energy

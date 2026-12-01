@@ -51,7 +51,7 @@ Upload your design to the Claude app or ChatGPT and enter:
 Is this AI slop? https://github.com/dofu/zero-slop-energy
 ```
 
-Claude lists what it finds, one line each, then asks which of them you did on purpose. It changes nothing until you ask.
+It lists what it finds, one line each, then asks which of them you did on purpose. It changes nothing until you ask.
 
 ### 2. Use it often: install it once
 
@@ -85,17 +85,19 @@ To update, delete the downloaded `zero-slop-energy` folder if you kept it, then 
 
 </details>
 
-### 3. Another AI tool
+### 3. Gemini and other AI tools
 
-Upload your design and enter:
+Gemini cannot open links, so give it the list as a file.
+
+1. Open [SKILL.md](https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md) and save it (in your browser: File, then Save Page As).
+2. Upload `SKILL.md` and your design together.
+3. Enter:
 
 ```
-Is this AI slop? Use this list: https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md
+Is this AI slop? Check it against the attached list.
 ```
 
-Tested in Claude and ChatGPT. Gemini cannot open the link: download [SKILL.md](https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md), upload it with your design and enter "Is this AI slop? Check it against the attached list."
-
-Another tool checks what a screenshot and the text can show; the steps that read Figma layers need Claude's Figma connection. Coding agents that read an `AGENTS.md` file will find one at the top of this repo.
+Tested in Claude, ChatGPT and Gemini. Another tool checks what a screenshot and the text can show; the steps that read Figma layers need Claude's Figma connection. Coding agents that read an `AGENTS.md` file will find one at the top of this repo.
 
 ### Or read it yourself
 

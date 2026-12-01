@@ -93,7 +93,9 @@ Upload your design and enter:
 Is this AI slop? Use this list: https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md
 ```
 
-Tested in Claude and ChatGPT. Another tool checks what a screenshot and the text can show; the steps that read Figma layers need Claude's Figma connection. Coding agents that read an `AGENTS.md` file will find one at the top of this repo.
+Tested in Claude and ChatGPT. Gemini cannot open the link: download [SKILL.md](https://raw.githubusercontent.com/dofu/zero-slop-energy/main/skills/zero-slop-energy/SKILL.md), upload it with your design and enter "Is this AI slop? Check it against the attached list."
+
+Another tool checks what a screenshot and the text can show; the steps that read Figma layers need Claude's Figma connection. Coding agents that read an `AGENTS.md` file will find one at the top of this repo.
 
 ### Or read it yourself
 
